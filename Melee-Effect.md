@@ -1,4 +1,3 @@
-# Melee Effect
 'melee'  
 
 Simulates a melee attack, applying effects to one or more targets in front of the user.  
