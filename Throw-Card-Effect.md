@@ -1,4 +1,3 @@
-# Throw Card Effect
 'throw_card'  
 
 Create a projectile that applies card effects.  
