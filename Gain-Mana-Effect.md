@@ -2,5 +2,5 @@
 
 Generates the user mana, to a maximum of 10.
 
-** Arguments
+## Arguments
 * amount (scalar: 1) - the amount of mana gained.
