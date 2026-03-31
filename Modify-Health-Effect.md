@@ -2,7 +2,7 @@
 
 Modifies the target's health, or the user's if there is no target.
 
-** Arguments
+## Arguments
 
 * amount (scalar: 0) - The amount of health applied to the target
 * scalingAmount (scalar: 0) - additional health, multiplied by the context scalar.
