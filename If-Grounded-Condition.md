@@ -1,6 +1,6 @@
 'if_grounded'
 
-applies effects to the target if it is grounded.
+Applies effects if the target is grounded.
 
 ## Arguments
 * effects (list[effect]: []) - Effects applied to the target if grounded
