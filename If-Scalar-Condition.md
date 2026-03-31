@@ -1,6 +1,6 @@
 'if_scalar'
 
-applies effects to the target if the context scalar is in the specified range
+Applies effects if the context scalar is in the specified range.
 
 ## Arguments
 * effects (list[effect]: []) - Effects applied to the target if condition is met
