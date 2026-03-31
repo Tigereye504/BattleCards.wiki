@@ -1,6 +1,6 @@
 'if_block'
 
-applies effects if the target block position contains one of the specified blocks
+Applies effects if the target block position contains one of the specified blocks.
 
 ## Arguments
 * effects (list[effect]: []) - Effects applied to the target if condition is met
