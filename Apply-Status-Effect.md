@@ -1,4 +1,3 @@
-# Apply Status Effect
 'apply_status'
 
 Apply a status effect to the target entity, or to the user if there is no target.
