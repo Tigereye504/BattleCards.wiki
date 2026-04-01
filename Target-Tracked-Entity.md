@@ -1,4 +1,4 @@
-'target_user'
+'target_tracked_entity'
 
 Targets the tracked entity with effects.
 
