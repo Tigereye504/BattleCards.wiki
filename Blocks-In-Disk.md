@@ -1,7 +1,6 @@
 'blocks_in_disk'
 
-As a scalar: returns the magnitude of a status effect on an entity
-As a effect: sets the context scalar to the above and calls its child effects.
+Applies effects to each block position in a disk shape.
 
 Currently, a target number of blocks is passed to determine the size of the disk. This is admittedly a bit clunky.
 
