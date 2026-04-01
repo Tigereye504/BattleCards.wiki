@@ -5,9 +5,9 @@ Translates the block position in the specified direction until a non-air block i
 ## Arguments
 * effects (list[effect]: []) - Effects applied to the new block position.
 * maxDistance (scalar: 3) - Distance the block position can move to find a surface.
-* maxBackwardDistance (scalar: 0) - Distance the block position can move back if already in a surface.
+* maxBackwardDistance (scalar: 0) - Distance the block position can move backwards if already in a surface.
 * distanceFromSurface (scalar: 0) - Distance of the final block position from a found surface.
-* direction (string: "down" (or "forward" if relative)) - A direction perpendicular to the disk. The direction is translated as follows:
+* direction (string: "down" (or "forward" if relative)) - The direction the block position moves in. The direction is translated as follows:
 > * case "" -> defaultDirection;
 > * case "up","above","y" -> Direction.UP;
 > * case "down","below" -> Direction.DOWN;
