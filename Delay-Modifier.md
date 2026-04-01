@@ -1,7 +1,7 @@
 'delay'
 
-Waits some number of ticks before applying effects
+Waits some number of ticks before applying effects.
 
 ## Arguments
-* effects (list[effect]: []) - Effects applied
+* effects (list[effect]: []) - Effects applied.
 * delay (scalar: 1) - Ticks delayed.
