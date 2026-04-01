@@ -1,6 +1,6 @@
 'absorption_scalar'
 
-As a scalar: returns the user's or target's absorption.
+As a scalar: returns a value based on the user's or target's absorption.
 As a effect: sets the context scalar to the above and calls its child effects.
 
 ## Arguments
