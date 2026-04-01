@@ -36,8 +36,8 @@ This provides documentation for datapack developers.
 ### Entity Modifiers
 * [If Grounded](https://github.com/Tigereye504/BattleCards/wiki/If-Grounded-Condition)  
 * [If Status](https://github.com/Tigereye504/BattleCards/wiki/If-Status-Condition)  
-* [Target Tracked Entity](https://github.com/Tigereye504/BattleCards/wiki/Target-Tracked-Entity) 
-* [Target User](https://github.com/Tigereye504/BattleCards/wiki/Target-User)  
+* [Target Tracked Entity](https://github.com/Tigereye504/BattleCards/wiki/Target-Tracked-Entity-Modifier) 
+* [Target User](https://github.com/Tigereye504/BattleCards/wiki/Target-User-Modifier)  
 ### Block Modifiers
 * [Blocks In Disk](https://github.com/Tigereye504/BattleCards/wiki/Blocks-In-Disk)  
 * [Blocks In List](https://github.com/Tigereye504/BattleCards/wiki/Blocks-In-List)  
