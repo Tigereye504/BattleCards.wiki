@@ -13,7 +13,7 @@ This provides documentation for datapack developers.
 * [Melee](https://github.com/Tigereye504/BattleCards/wiki/Melee-Effect)  
 * [Throw Card](https://github.com/Tigereye504/BattleCards/wiki/Throw-Card-Effect)  
 * [Entities in Radius](https://github.com/Tigereye504/BattleCards/wiki/Entities-In-Radius-Effect) 
-* [Nearest Entity](https://github.com/Tigereye504/BattleCards/wiki/Target-Nearest-Entity-Modifier) 
+* [Nearest Entity](https://github.com/Tigereye504/BattleCards/wiki/Target-Nearest-Entity) 
 ### Entity Effects  
 * [Apply Status](https://github.com/Tigereye504/BattleCards/wiki/Apply-Status-Effect) 
 * [Clear Status](https://github.com/Tigereye504/BattleCards/wiki/Clear-Status-Effect)
@@ -28,7 +28,7 @@ This provides documentation for datapack developers.
 * [Push](https://github.com/Tigereye504/BattleCards/wiki/Push-Effect)  
 * [Transfer Status](https://github.com/Tigereye504/BattleCards/wiki/Transfer-Status-Effect)  
 ### Block Effects
-* Replace Block  
+* [Replace Block](https://github.com/Tigereye504/BattleCards/wiki/Replace-Block-Effect)  
 ### Universal Modifiers
 * [Delay](https://github.com/Tigereye504/BattleCards/wiki/Delay-Modifier) 
 * [Repeat](https://github.com/Tigereye504/BattleCards/wiki/Repeat-Modifier)  
@@ -39,24 +39,24 @@ This provides documentation for datapack developers.
 * [Target Tracked Entity](https://github.com/Tigereye504/BattleCards/wiki/Target-Tracked-Entity) 
 * [Target User](https://github.com/Tigereye504/BattleCards/wiki/Target-User)  
 ### Block Modifiers
-* Blocks In Disk  
-* Blocks In List  
-* If Block  
-* Snap Block Pos to Surface  
+* [Blocks In Disk](https://github.com/Tigereye504/BattleCards/wiki/Blocks-In-Disk)  
+* [Blocks In List](https://github.com/Tigereye504/BattleCards/wiki/Blocks-In-List)  
+* [If Block](https://github.com/Tigereye504/BattleCards/wiki/If-Block-Condition)  
+* [Snap Block Pos to Surface](https://github.com/Tigereye504/BattleCards/wiki/Snap-Block-Pos-To-Surface)  
 ### Scalars
-* Absorption  
-* Addition  
-* Bounding  
-* Constant  
-* Distance to Target  
-* Health  
-* Hunger  
-* Multiplication  
-* Pitch to Target  
-* Random  
-* Recent Damage  
-* Status Effect Magnitude  
-* X Scalar  
-* Yaw to Target  
+* [Absorption](https://github.com/Tigereye504/BattleCards/wiki/Absorption-Scalar)  
+* [Addition](https://github.com/Tigereye504/BattleCards/wiki/Addition-Scalar)  
+* [Bounding](https://github.com/Tigereye504/BattleCards/wiki/Bounding-Scalar)  
+* [Constant](https://github.com/Tigereye504/BattleCards/wiki/Constant-Scalar)  
+* [Distance to Target](https://github.com/Tigereye504/BattleCards/wiki/Distance-To-Target-Scalar)  
+* [Health](https://github.com/Tigereye504/BattleCards/wiki/Health-Scalar)  
+* [Hunger](https://github.com/Tigereye504/BattleCards/wiki/Hunger-Scalar)  
+* [Multiplication](https://github.com/Tigereye504/BattleCards/wiki/Multiplication-Scalar)  
+* [Pitch to Target](https://github.com/Tigereye504/BattleCards/wiki/Pitch-To-Target-Scalar)  
+* [Random](https://github.com/Tigereye504/BattleCards/wiki/Random-Scalar)  
+* [Recent Damage](https://github.com/Tigereye504/BattleCards/wiki/Recent-Damage-Scalar)  
+* [Status Effect Magnitude](https://github.com/Tigereye504/BattleCards/wiki/Status-Effect-Magnitude-Scalar)  
+* [X Scalar](https://github.com/Tigereye504/BattleCards/wiki/X-Scalar)  
+* [Yaw to Target](https://github.com/Tigereye504/BattleCards/wiki/Yaw-To-Target-Scalar)  
 ### Other Effects
-* Retain Card  
+* [Retain Card](https://github.com/Tigereye504/BattleCards/wiki/Retain-Card)  
