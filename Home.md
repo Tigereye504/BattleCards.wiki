@@ -7,6 +7,7 @@ This provides documentation for datapack developers.
 * [Add a Card](https://github.com/Tigereye504/BattleCards/wiki/Add-A-Card)  
 * Add a Booster Pack  
 * Add a Prebuilt Deck  
+* [Card Balance](https://github.com/Tigereye504/BattleCards/blob/master/src/Card%20Balance.txt)
 
 ## Card Effects
 ### Delivery Methods
