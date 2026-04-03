@@ -11,8 +11,8 @@ Create a projectile that applies card effects.
 * pitch (scalar: 0) - vertical angle of throw.  
 * yaw (scalar: 0) - horizontal angle of throw.  
 * speed  (scalar: 1.5) - speed of throw.  
-* copies (scalar: 1) - number of cards thrown. Inflexible, recommend wrapping in a Repeat Effect instead.  
-* copyDelay (scalar: 1) - Effect unimplemented.  
+* count (scalar: 1) - number of cards thrown. Inflexible, recommend wrapping in a Repeat Effect instead.  
+* countDelay (scalar: 1) - Effect unimplemented.  
 * gravity (scalar: 0.05) - downward vector applied every tick, 0.05 is standard Minecraft gravity.  
 * piercing (scalar: 0) - number of times projectile will pierce entities.  
 * divergence (scalar: 0) - randomization of pitch and yaw.  
