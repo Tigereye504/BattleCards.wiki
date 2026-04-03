@@ -3,7 +3,7 @@
 This provides documentation for datapack developers.
 
 ## Basics
-* [Datapack Basics](https://github.com/Tigereye504/BattleCards/wiki/Datapack-Basics)   
+* Datapack Basics
 * [Add a Card](https://github.com/Tigereye504/BattleCards/wiki/Add-A-Card)  
 * Add a Booster Pack  
 * Add a Prebuilt Deck  
